@@ -36,27 +36,51 @@ I am a Backend Developer and B.Tech CSIT student passionate about building scala
 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
-### 1. Quorum – Collaborative Communication Platform
+1. Quorum – Collaborative Communication Platform
 
 A collaborative platform designed to bring teams together through real-time communication, meetings, organization management, and productivity tools.
 
-**Key Highlights:**
-- 220+ API endpoints.
-- JWT authentication with refresh-token rotation.
-- Organization-based access control.
-- PostgreSQL, Prisma, and Redis integration.
-- Real-time communication and WebRTC functionality.
-- Collaborative whiteboard and meeting features.
+Key Highlights:
 
-🔗 [Explore Quorum Backend](https://github.com/tusharTalan1/Quorum-Backend)
+220+ API endpoints.
 
-### 2. Street Fighter 2
+JWT authentication with refresh-token rotation.
 
-A game development project focused on implementing classic fighting-game mechanics and interactive gameplay.
+Organization-based access control.
 
-🔗 [Explore Street Fighter 2](https://github.com/vaishnaviJais2609/Street-Fighter-2)
+PostgreSQL, Prisma, and Redis integration.
+
+Real-time communication and WebRTC functionality.
+
+Collaborative whiteboard and meeting features.
+
+🔗 Explore Quorum Backend
+
+2. Landslide Monitoring Backend – SIH26001
+
+Backend for an AI/ML-based landslide early-warning system focused on India's Northeast region, providing geospatial risk visualization and community-based incident reporting.
+
+Key Highlights:
+
+Built REST APIs using Node.js, Express.js, Prisma, and PostgreSQL.
+
+Integrated GeoJSON-based APIs for district-level landslide risk visualization.
+
+Managed geospatial risk data covering 78 districts across Northeast India.
+
+Integrated AI/ML model output through secured API-key-protected endpoints.
+
+Implemented incident reporting with location-based data and status management.
+
+Added rate limiting to public incident-reporting APIs.
+
+Deployed backend on Render.
+
+Tech Stack: Node.js, Express.js, Prisma, PostgreSQL, GeoJSON, Render.
+
+🔗 GitHub Repository
 
 ---
 
