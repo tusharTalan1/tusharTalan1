@@ -1,62 +1,97 @@
-<!-- Animated header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:3b82f6&height=220&section=header&text=Tushar%20Talan&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Builder%20%7C%20Learner&descSize=18&descAlignY=58" />
+  <img src="assets/header.svg" alt="Tushar Talan - Backend Developer" width="100%"/>
 </p>
 
-<!-- Typing animation: lines type out, pause, erase, next line -->
+<h1 align="center">Hi, I'm Tushar Talan 👋</h1>
+<h3 align="center">Backend Developer | Java | Node.js | System Design</h3>
+
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&height=50&lines=Always+Learning...;Building+REST+APIs+%26+Real-Time+Systems;Node.js+%7C+TypeScript+%7C+Socket.IO;Turning+ideas+into+products+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=tusharTalan1&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
 </p>
 
-## 🚀 About Me
+## ⚡ How I work
 
-<!-- Animated GIF: upload your own to the repo (see note below) -->
 <p align="center">
-  <img src="assets/coding.gif" width="380" alt="coding animation" />
+  <img src="assets/flow.svg" alt="Request flow animation" width="100%"/>
 </p>
 
-I'm a **Backend Developer** and CSIT student at **AKGEC, Ghaziabad**, building scalable **REST APIs** and **real-time systems** with **Node.js** and **TypeScript**. I also build mobile apps with **Flutter**, and I'm always shipping side projects.
+I am a **Backend Developer** and **B.Tech CSIT student** passionate about building scalable applications, designing efficient backend systems, and solving real-world engineering problems.
 
-## 🔥 Currently Building
-
-- 🔧 **Quorum**: real-time collaboration platform (Socket.IO, WebRTC)
-- 🏢 **WorkGrid**: Microsoft Teams-style collaboration platform
-- 🌍 **Landslide Early Warning App**: SIH project with heatmap features
+- 💻 Experienced in building backend applications and REST APIs
+- 🚀 Developing **Quorum**, a collaborative communication platform
+- 🌱 Exploring **System Design, WebRTC, distributed systems**, and backend architecture
+- 🛠️ Interested in scalable systems, database design, and software engineering
+- 🤝 Open to learning, collaboration, and interesting development projects
 
 ## 🛠️ Tech Stack
 
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=java,js,ts"/>
+
+**Backend Development**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma"/>
+
+**Database & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis"/>
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+## 🚀 Featured Projects
+
+### 1. Quorum – Collaborative Communication Platform
+
+A collaborative platform designed to bring teams together through real-time communication, meetings, organization management, and productivity tools.
+
+**Key Highlights:**
+- 220+ API endpoints
+- JWT authentication with refresh-token rotation
+- Organization-based access control
+- PostgreSQL, Prisma, and Redis integration
+- Real-time communication and WebRTC functionality
+- Collaborative whiteboard and meeting features
+
+🔗 [Explore Quorum Backend](https://github.com/tusharTalan1/Quorum-Backend)
+
+### 2. Landslide Monitoring Backend – SIH26001
+
+Backend for an AI/ML-based landslide early-warning system focused on India's Northeast region, providing geospatial risk visualization and community-based incident reporting.
+
+**Key Highlights:**
+- Built REST APIs using Node.js, Express.js, Prisma, and PostgreSQL
+- Integrated GeoJSON-based APIs for district-level landslide risk visualization
+- Managed geospatial risk data covering 78 districts across Northeast India
+- Integrated AI/ML model output through secured API-key-protected endpoints
+- Implemented incident reporting with location-based data and status management
+- Added rate limiting to public incident-reporting APIs
+- Deployed backend on Render
+
+**Tech Stack:** Node.js, Express.js, Prisma, PostgreSQL, GeoJSON, Render
+
+🔗 [GitHub Repository](https://github.com/tusharTalan1/Land_slide-SIH26) · 🌐 [Live Backend](https://land-slide-sih26.onrender.com)
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,express,flutter,dart,mongodb,postgres,git,github,vscode&perline=11" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tusharTalan1&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharTalan1&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
-## 📊 GitHub Stats
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tusharTalan1/tusharTalan1/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</p>
+
+## 🤝 Connect With Me
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tusharTalan1&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=tusharTalan1&theme=tokyonight&hide_border=true" />
+  <a href="https://www.linkedin.com/in/tushar-talan-99b526394/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://github.com/tusharTalan1"><img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharTalan1&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tusharTalan1/tusharTalan1/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
-
-<!-- Animated footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0d1117&height=120&section=footer" />
+  <i>"Building, learning, and engineering better solutions every day."</i>
 </p>
